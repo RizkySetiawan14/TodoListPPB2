@@ -8,7 +8,7 @@ import kotlinx.coroutines.tasks.await
 class ListUseCase {
 
     private val db = Firebase.firestore
-    // Sesuaikan nama collection di Firestore kamu (misal "todo" atau "list")
+    // Sesuaikan nama collection di Firestore kamu
     private val collectionName = "list"
 
     // 1. GET ALL DATA
